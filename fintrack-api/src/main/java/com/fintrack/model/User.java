@@ -31,7 +31,7 @@ public class User {
     private LocalDateTime createdAt;
 
     @PrePersist //marca um método_ que será executado automaticamente antes da entidade ser inserida no banco
-    public void prePersist(){
+    protected void prePersist(){
         this.createdAt = LocalDateTime.now();
     }
 }
