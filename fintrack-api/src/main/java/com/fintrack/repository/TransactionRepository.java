@@ -15,7 +15,7 @@ public interface TransactionRepository extends JpaRepository<Transaction, Long> 
 
     @Query("SELECT t FROM Transaction t WHERE t.user = :user AND YEAR(t.date) = :year AND " +
             "MONTH(t.date) = :month ORDER BY t.date DESC")
-    List<Transaction> findByUserYearAndMonth(
+    List<Transaction> findByUserAndYearAndMonth(
           @Param("user") User user,
           @Param("year") int year,
           @Param("month") int month
