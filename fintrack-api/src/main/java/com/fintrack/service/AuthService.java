@@ -3,6 +3,7 @@ package com.fintrack.service;
 import com.fintrack.dto.AuthResponse;
 import com.fintrack.dto.LoginRequest;
 import com.fintrack.dto.RegisterRequest;
+import com.fintrack.exception.ApiException;
 import com.fintrack.model.RefreshToken;
 import com.fintrack.model.User;
 import com.fintrack.repository.RefreshTokenRepository;
