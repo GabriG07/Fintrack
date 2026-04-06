@@ -15,7 +15,7 @@ public class ExchangeService {
     private final RestTemplate restTemplate = new RestTemplate();
 
     @SuppressWarnings("unchecked")
-    public ExchangeRateResponse gerRates() {
+    public ExchangeRateResponse getRates() {
         // Faz GET e deserializa o JSON em Map<String, Object>
         Map<String, Object> body = restTemplate.getForObject(URL, Map.class);
         if (body == null) {
