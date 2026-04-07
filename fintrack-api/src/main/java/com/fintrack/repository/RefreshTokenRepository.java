@@ -2,8 +2,9 @@ package com.fintrack.repository;
 
 import com.fintrack.model.RefreshToken;
 import com.fintrack.model.User;
-import jakarta.transaction.Transactional;
+
 import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.transaction.annotation.Transactional;
 
 import java.util.Optional;
 
