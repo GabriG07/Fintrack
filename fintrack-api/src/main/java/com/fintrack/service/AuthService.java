@@ -96,6 +96,7 @@ public class AuthService {
     // Cria um novo refresh token, deletando o anterior se existir
     private String createRefreshToken(User user){
         refreshTokenRepository.deleteByUser(user);  //manter apenas 1 token por usuário
+        refreshTokenRepository.flush(); // força o DELETE antes do INSERT
         var rt = RefreshToken.builder()
                 .user(user)
                 .token(UUID.randomUUID().toString())
